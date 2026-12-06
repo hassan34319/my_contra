@@ -43,13 +43,13 @@ export function Stats() {
             <strong>Top 1%</strong>of independents on Contra
           </li>
           <li>
-            <strong>5.0</strong>average from 19 client reviews
+            <strong>40+</strong>client reviews, 5.0 on Contra
           </li>
           <li>
-            <strong>50+</strong>projects shipped
+            <strong>$160K+</strong>earned from client work
           </li>
           <li>
-            <strong>4 years</strong>building for founders
+            <strong>50+</strong>projects shipped in 4 years
           </li>
         </ul>
       </div>
