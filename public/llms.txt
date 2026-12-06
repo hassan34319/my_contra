@@ -43,6 +43,10 @@ Key facts:
 
 ## Articles
 
+- [Two-way calendar sync without duplicate events](https://www.hassaniqbal.dev/writing/two-way-calendar-sync-without-duplicates): marking app-created events so Google Calendar webhooks do not create duplicates.
+- [Onboarding with short videos instead of a text guide](https://www.hassaniqbal.dev/writing/onboarding-videos-instead-of-text-guide): how a WhatsApp AI assistant taught users one feature a day.
+- [How I work with founders](https://www.hassaniqbal.dev/writing/how-i-work-with-founders): planning, plain-language updates and small wins.
+- [Design wanted pages, engineering had bugs](https://www.hassaniqbal.dev/writing/design-wanted-pages-engineering-had-bugs): resolving a priority conflict at a startup.
 - [Supabase says RLS is disabled in public](https://www.hassaniqbal.dev/writing/supabase-rls-disabled-in-public): what the warning means and how to fix it.
 - [Google CASA Tier 2 assessment](https://www.hassaniqbal.dev/writing/google-casa-tier-2-assessment): what it involved for an app that reads Gmail.
 - [Moving a Bolt app to Next.js and Supabase](https://www.hassaniqbal.dev/writing/bolt-app-to-nextjs-supabase): what carries over and what does not.

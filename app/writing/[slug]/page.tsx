@@ -11,6 +11,10 @@ export const generateStaticParams = () => posts.map((p) => ({ slug: p.slug }));
 
 // Shorter titles for search results. The page itself shows the full headline.
 const seoTitles: Record<string, string> = {
+  "two-way-calendar-sync-without-duplicates": "Two-Way Google Calendar Sync Without Duplicate Events",
+  "onboarding-videos-instead-of-text-guide": "Chatbot Onboarding: Short Videos Beat a Text Guide",
+  "how-i-work-with-founders": "How I Work With Founders as a Freelance Developer",
+  "design-wanted-pages-engineering-had-bugs": "Design vs Engineering Priorities at a Startup",
   "supabase-rls-disabled-in-public": "Supabase RLS Disabled in Public: What It Means and the Fix",
   "google-casa-tier-2-assessment": "Google CASA Tier 2 Assessment: What It Involves for Gmail",
   "bolt-app-to-nextjs-supabase": "Moving a Bolt App to Next.js and Supabase: What Carries Over",
