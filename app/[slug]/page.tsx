@@ -264,7 +264,7 @@ function ServicePage({ s }: { s: Service }) {
       <section className="band light">
         <div className="wrap">
           {s.intro.slice(1).map((p, i) => (
-            <p key={i} className="measure" style={{ fontSize: "1.3rem", marginBottom: "2.5rem" }}>
+            <p key={i} className="measure" style={{ fontSize: "1.15rem", marginBottom: "2.5rem" }}>
               {p}
             </p>
           ))}

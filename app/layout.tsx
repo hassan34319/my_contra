@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import "@fontsource-variable/bricolage-grotesque/wdth.css";
-import "@fontsource-variable/newsreader";
+import "@fontsource-variable/geist";
 import "./globals.css";
 import { site } from "@/lib/site";
 import Analytics from "@/components/Analytics";
