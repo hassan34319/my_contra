@@ -6,7 +6,6 @@ export const site = {
   cal: "https://cal.com/hassan-343",
   contra: "https://contra.com/hassan_iqbal_yimnydlb",
   contraReviews: "https://contra.com/hassan_iqbal_yimnydlb/reviews",
-  fiverr: "https://www.fiverr.com/hassaniqbal34",
   linkedin: "https://www.linkedin.com/in/muhammad-hassan-747aa0251",
   location: "Karachi, Pakistan",
   description:

@@ -102,7 +102,7 @@ export default function Home() {
             ))}
           </div>
           <p className="allwork">
-            Read all 53: <a href={site.contraReviews}>19 on Contra</a> and <a href={site.fiverr}>34 on Fiverr</a>
+            <a href={site.contraReviews}>Read more client reviews on Contra</a>
           </p>
         </div>
       </section>
