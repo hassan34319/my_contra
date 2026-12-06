@@ -8,6 +8,8 @@ const tracked = [
   ["/sig", "email", "signature"],
   ["/c", "contra", "profile"],
   ["/t", "toptal", "profile"],
+  ["/hn", "hackernews", "thread"],
+  ["/dev", "devto", "profile"],
 ];
 
 const nextConfig = {
