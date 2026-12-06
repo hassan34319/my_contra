@@ -7,7 +7,7 @@ Next.js (App Router) site. All text lives in `lib/content.ts`, contact details i
     npm run dev
 
 ## Before going live
-1. In Vercel, add the environment variable `NEXT_PUBLIC_SITE_URL` with your domain, for example `https://hassaniqbal.dev`. The sitemap and page addresses use it.
+1. In Vercel, add the environment variable `NEXT_PUBLIC_SITE_URL` with your domain, for example `https://www.hassaniqbal.dev`. The sitemap and page addresses use it.
 2. Optional: add `NEXT_PUBLIC_POSTHOG_KEY` to record visits and their sources. Without it the site runs with no analytics.
 
 ## Tracking links

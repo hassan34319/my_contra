@@ -1,7 +1,7 @@
 export const site = {
   name: "Hassan Iqbal",
   role: "Full-stack and AI developer",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://hassaniqbal.dev").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.hassaniqbal.dev").replace(/\/$/, ""),
   email: "hassaniqbal19343@gmail.com",
   cal: "https://cal.com/hassan-343",
   contra: "https://contra.com/hassan_iqbal_yimnydlb",
