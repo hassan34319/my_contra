@@ -1,0 +1,31 @@
+# Hassan Iqbal
+
+Full-stack and AI developer based in Karachi, Pakistan. Takes apps built with Bolt, Replit and Lovable to production, and builds AI agents into products for early-stage founders. Works mainly in Next.js, TypeScript, Supabase, Stripe, and the Claude, GPT and Gemini APIs.
+
+## Work
+- /work/nestlink: a founder's Bolt prototype rebuilt into a real estate platform, live on web, iOS and Android with paying customers.
+- /work/prsoo: an AI coaching app built with Claude for a non-technical founder, launched in four weeks and live with paying users.
+- /work/procursea: a stalled Replit build taken to production, reading supplier quotes from Gmail and Outlook, with orders and payments.
+- /work/syndri: an AI agent that designs jewellery with customers in a chat, in private beta with payments.
+- /work/chronicler: a WhatsApp AI assistant for an a16z-backed startup that onboarded 1,000+ users during its viral launch.
+
+- /work: all work, including smaller projects.
+
+## Portfolios
+- /rebuild: Bolt, Replit and Lovable apps taken to production.
+- /ai-agents: AI agents built into products.
+- /full-stack: new products built end to end for non-technical founders.
+
+## Guides
+- /fix-bolt-app
+- /replit-to-production
+- /lovable-to-production
+- /whatsapp-ai-agent-development
+- /hire-claude-ai-developer
+- /build-ai-coaching-app
+- /ai-image-generation-app-development
+- /technical-co-founder-alternative
+- /mvp-development-for-startups
+
+## Contact
+See /contact

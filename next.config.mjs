@@ -1,0 +1,31 @@
+/** Short links for tracking where visitors come from.
+ *  Share these instead of the bare domain. Each one lands on the home page
+ *  with a source tag that analytics records. Edit or add lines freely. */
+const tracked = [
+  ["/li", "linkedin", "profile"],
+  ["/dm", "linkedin", "message"],
+  ["/p", "proposal", "link"],
+  ["/sig", "email", "signature"],
+  ["/c", "contra", "profile"],
+  ["/t", "toptal", "profile"],
+];
+
+const nextConfig = {
+  async redirects() {
+    const home = tracked.map(([source, src, medium]) => ({
+      source,
+      destination: `/?utm_source=${src}&utm_medium=${medium}`,
+      permanent: false,
+    }));
+    // Same short links, but landing on one portfolio: /p/rebuild, /dm/ai-agents, /t/full-stack ...
+    const deep = tracked.map(([source, src, medium]) => ({
+      source: `${source}/:page(rebuild|ai-agents|full-stack)`,
+      destination: `/:page?utm_source=${src}&utm_medium=${medium}`,
+      permanent: false,
+    }));
+    const moved = [{ source: "/ai-agent-developer", destination: "/ai-agents", permanent: true }];
+    return [...deep, ...home, ...moved];
+  },
+};
+
+export default nextConfig;
