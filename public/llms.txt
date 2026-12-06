@@ -1,31 +1,58 @@
 # Hassan Iqbal
 
-Full-stack and AI developer based in Karachi, Pakistan. Takes apps built with Bolt, Replit and Lovable to production, and builds AI agents into products for early-stage founders. Works mainly in Next.js, TypeScript, Supabase, Stripe, and the Claude, GPT and Gemini APIs.
+> Hassan Iqbal is a full-stack and AI developer based in Karachi, Pakistan, who works with early-stage founders, mostly in the US and UK. He does three kinds of work: taking apps built with AI tools (Bolt, Replit, Lovable) to production, building AI agents into products, and building new products end to end for founders without a technical co-founder.
 
-## Work
-- /work/nestlink: a founder's Bolt prototype rebuilt into a real estate platform, live on web, iOS and Android with paying customers.
-- /work/prsoo: an AI coaching app built with Claude for a non-technical founder, launched in four weeks and live with paying users.
-- /work/procursea: a stalled Replit build taken to production, reading supplier quotes from Gmail and Outlook, with orders and payments.
-- /work/syndri: an AI agent that designs jewellery with customers in a chat, in private beta with payments.
-- /work/chronicler: a WhatsApp AI assistant for an a16z-backed startup that onboarded 1,000+ users during its viral launch.
+Key facts:
 
-- /work: all work, including smaller projects.
+- 4 years of professional experience. Top 1% of independents on Contra, 5.0 average rating from 19 client reviews, 50+ projects shipped. Member of the Toptal network.
+- Main stack: Next.js, TypeScript, Supabase and PostgreSQL, Stripe, Vercel. AI work with Claude, GPT and Gemini. Also Temporal, LangGraph, FastAPI and AWS.
+- NestLink: led the 15-week rebuild of a founder's Bolt prototype into a real estate platform. Live on web, iOS and Android with paying customers.
+- Prsoo: built an AI coaching app on Claude for a non-technical founder. First scoping call to launch in four weeks. Live with paying users.
+- Procursea: audited a stalled 69,000-line Replit build, fixed its security, added Gmail and Outlook quote reading, orders and Stripe billing, and passed Google's CASA Tier 2 security assessment.
+- Syndri: built an AI agent that designs fine jewellery with customers in a chat. In private beta with payments.
+- Chronicler: frontend lead, later full-stack and AI, on a WhatsApp AI assistant for an a16z-backed startup. Onboarded 1,000+ users during a viral launch.
+- Does not build native mobile apps in Swift or React Native, and does not fine-tune models.
+- To hire him: book a 20-minute call at https://cal.com/hassan-343 or use the contact page.
 
 ## Portfolios
-- /rebuild: Bolt, Replit and Lovable apps taken to production.
-- /ai-agents: AI agents built into products.
-- /full-stack: new products built end to end for non-technical founders.
 
-## Guides
-- /fix-bolt-app
-- /replit-to-production
-- /lovable-to-production
-- /whatsapp-ai-agent-development
-- /hire-claude-ai-developer
-- /build-ai-coaching-app
-- /ai-image-generation-app-development
-- /technical-co-founder-alternative
-- /mvp-development-for-startups
+- [AI-built apps taken to production](https://www.hassaniqbal.dev/rebuild): Bolt, Replit and Lovable apps audited, then fixed or rebuilt for paying customers.
+- [AI agents](https://www.hassaniqbal.dev/ai-agents): agents built into real products, with memory, payments and tests on every change.
+- [Full-stack for non-technical founders](https://www.hassaniqbal.dev/full-stack): products built from the first call to paying users.
+- [All work](https://www.hassaniqbal.dev/work): every case study plus smaller client and personal projects.
 
-## Contact
-See /contact
+## Case studies
+
+- [NestLink](https://www.hassaniqbal.dev/work/nestlink): Bolt prototype rebuilt into a production real estate platform.
+- [Prsoo](https://www.hassaniqbal.dev/work/prsoo): AI coaching app from idea to launch in four weeks.
+- [Procursea](https://www.hassaniqbal.dev/work/procursea): stalled Replit build taken to production.
+- [Syndri](https://www.hassaniqbal.dev/work/syndri): AI agent that designs jewellery with customers.
+- [Chronicler](https://www.hassaniqbal.dev/work/chronicler): WhatsApp AI agent for an a16z-backed startup.
+
+## Services
+
+- [Hire a Bolt.new developer](https://www.hassaniqbal.dev/fix-bolt-app): fix or rebuild a Bolt app.
+- [Replit app to production](https://www.hassaniqbal.dev/replit-to-production): what gets checked and fixed first.
+- [Lovable app to production](https://www.hassaniqbal.dev/lovable-to-production): Supabase access rules, payments, owning the code.
+- [WhatsApp AI agent development](https://www.hassaniqbal.dev/whatsapp-ai-agent-development): voice notes, links, images, calendar.
+- [Hire a Claude AI developer](https://www.hassaniqbal.dev/hire-claude-ai-developer): products built on the Claude API.
+- [Build an AI coaching app](https://www.hassaniqbal.dev/build-ai-coaching-app): a coach's method turned into a product.
+- [AI image generation app development](https://www.hassaniqbal.dev/ai-image-generation-app-development): consistent designs, specs that match the image.
+- [Technical co-founder alternative](https://www.hassaniqbal.dev/technical-co-founder-alternative): launching without a technical co-founder.
+- [MVP development for startups](https://www.hassaniqbal.dev/mvp-development-for-startups): one developer, fixed scope, 4 to 15 weeks.
+
+## Articles
+
+- [Supabase says RLS is disabled in public](https://www.hassaniqbal.dev/writing/supabase-rls-disabled-in-public): what the warning means and how to fix it.
+- [Google CASA Tier 2 assessment](https://www.hassaniqbal.dev/writing/google-casa-tier-2-assessment): what it involved for an app that reads Gmail.
+- [Moving a Bolt app to Next.js and Supabase](https://www.hassaniqbal.dev/writing/bolt-app-to-nextjs-supabase): what carries over and what does not.
+- [AI code audit of 69,000 lines](https://www.hassaniqbal.dev/writing/ai-code-audit-69000-lines): how a full audit of AI-generated code was run.
+- [Rebuild or fix an AI-built app](https://www.hassaniqbal.dev/writing/rebuild-or-fix-ai-built-app): the four questions behind the decision.
+- [Five checks for AI-built apps](https://www.hassaniqbal.dev/writing/five-checks-ai-built-app): what to check before launch, without reading code.
+- [AI image and spec sheet mismatch](https://www.hassaniqbal.dev/writing/ai-image-and-spec-sheet-mismatch): keeping generated images and written specs in agreement.
+
+## Elsewhere
+
+- [Contra profile and client reviews](https://contra.com/hassan_iqbal_yimnydlb)
+- [LinkedIn](https://www.linkedin.com/in/muhammad-hassan-747aa0251)
+- [Contact](https://www.hassaniqbal.dev/contact)
