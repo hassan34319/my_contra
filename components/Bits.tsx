@@ -43,7 +43,7 @@ export function Stats() {
             <strong>Top 1%</strong>of independents on Contra
           </li>
           <li>
-            <strong>40+</strong>client reviews, 5.0 on Contra
+            <strong>53</strong>client reviews, 5.0 on Contra and Fiverr
           </li>
           <li>
             <strong>$160K+</strong>earned from client work

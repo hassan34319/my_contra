@@ -40,6 +40,9 @@ export default function Contact() {
               <a href={site.contra}>Contra</a>, where my past clients have left their reviews
             </li>
             <li>
+              <a href={site.fiverr}>Fiverr</a>, with reviews from my earlier clients
+            </li>
+            <li>
               <a href={site.linkedin}>LinkedIn</a>
             </li>
           </ul>

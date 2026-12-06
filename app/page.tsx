@@ -101,6 +101,9 @@ export default function Home() {
               <QuoteBlock q={q} key={q.name} />
             ))}
           </div>
+          <p className="allwork">
+            Read all 53: <a href={site.contraReviews}>19 on Contra</a> and <a href={site.fiverr}>34 on Fiverr</a>
+          </p>
         </div>
       </section>
 

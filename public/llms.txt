@@ -4,7 +4,7 @@
 
 Key facts:
 
-- 4 years of professional experience. Top 1% of independents on Contra with a 5.0 rating. 40+ client reviews across platforms, 50+ projects shipped, and over $160K earned from client work. Member of the Toptal network.
+- 4 years of professional experience. Top 1% of independents on Contra with a 5.0 rating. 53 client reviews across Contra (19) and Fiverr (34) with a 5.0 average on both, 50+ projects shipped, and over $160K earned from client work. Member of the Toptal network.
 - Main stack: Next.js, TypeScript, Supabase and PostgreSQL, Stripe, Vercel. AI work with Claude, GPT and Gemini. Also Temporal, LangGraph, FastAPI and AWS.
 - NestLink: led the 15-week rebuild of a founder's Bolt prototype into a real estate platform. Live on web, iOS and Android with paying customers.
 - Prsoo: built an AI coaching app on Claude for a non-technical founder. First scoping call to launch in four weeks. Live with paying users.
@@ -54,5 +54,6 @@ Key facts:
 ## Elsewhere
 
 - [Contra profile and client reviews](https://contra.com/hassan_iqbal_yimnydlb)
+- [Fiverr reviews](https://www.fiverr.com/hassaniqbal34)
 - [LinkedIn](https://www.linkedin.com/in/muhammad-hassan-747aa0251)
 - [Contact](https://www.hassaniqbal.dev/contact)
