@@ -37,7 +37,7 @@ export const portfolios: Portfolio[] = [
     door: "Your AI-built app can't launch",
     title: "Bolt, Replit & Lovable App to Production | Hire a Developer",
     description:
-      "AI-built app works in the demo but can't launch? I audit it, then fix or rebuild it for production. NestLink and Procursea shipped. Free first look in 48 hours.",
+      "AI-built app works in the demo but can't launch? I audit it, then fix or rebuild it for production. NestLink and Procursea shipped. Audit in one week.",
     h1: "Your Bolt or Replit app works in the demo. I make it work for paying customers.",
     lede: "I take apps built with AI tools and ship the version you can sell: secure logins, customer data kept apart, payments that never get stuck, and code that survives the next change.",
     cases: ["nestlink", "procursea"],
@@ -51,15 +51,15 @@ export const portfolios: Portfolio[] = [
       { t: "Every fix breaks something else", d: "Generated code repeats itself, so a change in one place quietly breaks three others." },
     ],
     steps: [
-      { t: "A free first look", d: "Send me the link. Within 48 hours I reply with the first three things I would fix." },
+      { t: "A fixed-price audit", d: "One week, $1,500. I trace every key flow, check security, data separation and payments, and give you a written report ranked by urgency." },
       { t: "A full audit", d: "I read all of the code and write you a report, ordered by urgency. On Procursea that was 69,000 lines." },
       { t: "Fix or rebuild, in milestones", d: "A fixed scope, delivered in stages. NestLink was a full rebuild in 15 weeks. A repair is shorter." },
       { t: "Launch, and I stay on", d: "The first weeks with real customers always surface changes. I have been NestLink's engineer for over a year." },
     ],
     offer: {
-      h: "Start with a free first look",
-      p: "Send me your app link and one line on where it is stuck. Within 48 hours I will reply with the first three things I would fix and whether I would repair or rebuild. If you want the full written audit after that, it is a separate fixed-price piece of work.",
-      cta: "Send me your app link",
+      h: "Start with a Launch Readiness Audit",
+      p: "One week, $1,500, fixed. I read the code, trace every key flow, and check security, data separation and payments. You get a written report ranked by urgency, with a verdict on each part: keep, repair or replace. If you hire me for the fixes, the audit fee comes off that bill. To start, email me your app link.",
+      cta: "Book the audit",
     },
     more: "guides",
     faq: [

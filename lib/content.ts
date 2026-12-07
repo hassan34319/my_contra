@@ -324,7 +324,7 @@ export const services: Service[] = [
     nav: "Bolt",
     title: "Hire a Bolt.new Developer: Fix or Rebuild Your App",
     description:
-      "Bolt app breaking as real users arrive? I rebuilt a founder's Bolt prototype into a platform live on web, iOS and Android with paying customers. Free first look.",
+      "Bolt app breaking as real users arrive? I rebuilt a Bolt prototype into a platform live on web, iOS and Android with paying customers. Audit in one week.",
     h1: "Your Bolt app works in the demo. I make it work for paying customers.",
     intro: [
       "Bolt is a good way to find out whether people want your product. It is a poor place to run a business from. Somewhere between the first test users and the first invoice, things start breaking faster than you can prompt them fixed.",
@@ -361,7 +361,7 @@ export const services: Service[] = [
     nav: "Replit",
     title: "Take Your Replit App to Production | Hire a Developer",
     description:
-      "Replit build stalled before launch? I audited a 69,000-line Replit app, fixed its security and took it to production with payments. Free first look in 48 hours.",
+      "Replit build stalled before launch? I audited a 69,000-line Replit app, fixed its security and took it to production with payments. Audit in one week.",
     h1: "Your Replit build stalled before launch. I get it to production.",
     intro: [
       "Replit gets a product most of the way there quickly. The last part is the slow part: security, customer data, payments, and the bugs that only show up when real people use it.",

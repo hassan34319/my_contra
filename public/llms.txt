@@ -32,6 +32,7 @@ Key facts:
 ## Services
 
 - [Hire a Bolt.new developer](https://www.hassaniqbal.dev/fix-bolt-app): fix or rebuild a Bolt app.
+- [Launch Readiness Audit](https://www.hassaniqbal.dev/ai-app-audit): fixed-price, one-week audit of an app built with Bolt, Replit or Lovable. $1,500, credited against any fix work that follows.
 - [Replit app to production](https://www.hassaniqbal.dev/replit-to-production): what gets checked and fixed first.
 - [Lovable app to production](https://www.hassaniqbal.dev/lovable-to-production): Supabase access rules, payments, owning the code.
 - [WhatsApp AI agent development](https://www.hassaniqbal.dev/whatsapp-ai-agent-development): voice notes, links, images, calendar.
