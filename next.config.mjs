@@ -19,9 +19,9 @@ const nextConfig = {
       destination: `/?utm_source=${src}&utm_medium=${medium}`,
       permanent: false,
     }));
-    // Same short links, but landing on one portfolio: /p/rebuild, /dm/ai-agents, /t/full-stack ...
+    // Same short links, but landing on one portfolio: /p/rebuild, /dm/ai-agents, /t/full-stack, /dm/ai-app-audit ...
     const deep = tracked.map(([source, src, medium]) => ({
-      source: `${source}/:page(rebuild|ai-agents|full-stack)`,
+      source: `${source}/:page(rebuild|ai-agents|full-stack|ai-app-audit)`,
       destination: `/:page?utm_source=${src}&utm_medium=${medium}`,
       permanent: false,
     }));
