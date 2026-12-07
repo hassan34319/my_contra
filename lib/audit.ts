@@ -38,7 +38,7 @@ export const auditService: Service = {
     },
     {
       q: "What do you need from me?",
-      a: "Read access to the code and a test login. I do not change anything in your app during the audit.",
+      a: "Read access to the code, either the GitHub repository or the project on Replit, Bolt or Lovable. Read access to the database, so I can check the tables and who is allowed to read what. And two test accounts, so I can test whether one customer can reach another's data. I do not change anything in your app during the audit.",
     },
     {
       q: "Do I have to hire you for the fixes?",
