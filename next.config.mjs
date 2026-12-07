@@ -25,8 +25,17 @@ const nextConfig = {
       destination: `/:page?utm_source=${src}&utm_medium=${medium}`,
       permanent: false,
     }));
+    // The old address forwards to the real domain, so there is one site and one set of numbers.
+    const oldHost = [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "my-contra.vercel.app" }],
+        destination: "https://www.hassaniqbal.dev/:path*",
+        permanent: true,
+      },
+    ];
     const moved = [{ source: "/ai-agent-developer", destination: "/ai-agents", permanent: true }];
-    return [...deep, ...home, ...moved];
+    return [...oldHost, ...deep, ...home, ...moved];
   },
 };
 
