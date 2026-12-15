@@ -17,6 +17,10 @@ const seoTitles: Record<string, string> = {
   "design-wanted-pages-engineering-had-bugs": "Design vs Engineering Priorities at a Startup",
   "supabase-rls-disabled-in-public": "Supabase RLS Disabled in Public: What It Means and the Fix",
   "google-casa-tier-2-assessment": "Google CASA Tier 2 Assessment: What It Involves for Gmail",
+  "casa-al1-tier-2-assessment": "CASA AL1 (Formerly Tier 2): A Real Assessment, Start to Finish",
+  "casa-scan-findings-ai-built-app": "What a CASA Scan Flags in AI-Built Apps and How to Fix It",
+  "casa-saq-evidence-questions": "CASA SAQ Evidence: The Questions the Lab Asked Us to Prove",
+  "owasp-zap-before-casa-scan": "OWASP ZAP Before a CASA Scan: What It Flagged on a Real App",
   "bolt-app-to-nextjs-supabase": "Moving a Bolt App to Next.js and Supabase: What Carries Over",
   "ai-code-audit-69000-lines": "AI Code Audit: How I Audited 69,000 Lines of AI Code",
   "rebuild-or-fix-ai-built-app": "Rebuild or Fix an AI-Built App? How I Decide",
@@ -102,11 +106,26 @@ export default async function PostPage({ params }: Props) {
                   <p key={i}>{b.p}</p>
                 )
               )}
+              {p.related && p.related.length > 0 && (
+                <>
+                  <h2>Read next</h2>
+                  <ul>
+                    {p.related
+                      .map((s) => posts.find((x) => x.slug === s))
+                      .filter((x): x is (typeof posts)[number] => Boolean(x))
+                      .map((r) => (
+                        <li key={r.slug}>
+                          <Link href={`/writing/${r.slug}`}>{r.title}</Link>
+                        </li>
+                      ))}
+                  </ul>
+                </>
+              )}
             </div>
           </div>
         </div>
       </article>
-      <Close subject={`Read: ${p.title}`} />
+      <Close subject={`Read: ${p.title}`} heading={p.close?.heading} text={p.close?.text} />
     </>
   );
 }

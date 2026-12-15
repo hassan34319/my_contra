@@ -27,7 +27,7 @@ export default function Home() {
     url: site.url,
     email: `mailto:${site.email}`,
     address: { "@type": "PostalAddress", addressLocality: "Karachi", addressCountry: "PK" },
-    sameAs: [site.contra, site.linkedin],
+    sameAs: [site.contra, site.linkedin, site.github, site.dev],
     knowsAbout: [
       "Taking Bolt, Replit and Lovable apps to production",
       "AI agent development",

@@ -63,10 +63,10 @@ export const focus: Service[] = [
     slug: "hire-claude-ai-developer",
     group: "ai-agents",
     nav: "Claude developer",
-    title: "Hire a Claude AI Developer | Apps Built on the Claude API",
+    title: "Hire a Claude and Anthropic API Developer | Apps in Production",
     description:
-      "Hire a Claude AI developer with products in production: an AI coaching app on Claude Sonnet launched in 4 weeks, plus an MCP server Claude can call directly.",
-    h1: "Hire a Claude AI developer with a Claude product in production.",
+      "Hire a Claude and Anthropic API developer with products in production: an AI coaching app on Claude Sonnet launched in 4 weeks, plus an MCP server Claude can call.",
+    h1: "Hire a Claude and Anthropic API developer with a Claude product in production.",
     intro: [
       "Prsoo, an AI coaching app I built on Claude Sonnet, went from the first scoping call to launch in four weeks and is live with paying users.",
       "Calling the Claude API is the easy part. The work is everything around it: keeping context across a long conversation, getting answers in a shape your app can use, showing replies as they are written, and knowing when a prompt change made things worse.",
@@ -92,6 +92,18 @@ export const focus: Service[] = [
       {
         q: "Have you built an MCP server?",
         a: "Yes. Drug Alert, a project of my own, includes an MCP server on AWS that Claude can call to check medicine shortages and recalls.",
+      },
+      {
+        q: "What can you build with the Claude API?",
+        a: "Chat products that keep context over long conversations, agents that call tools to read and update your data, document writing and review, and search over your own content. Prsoo is a coaching app; Chronicler was a WhatsApp assistant.",
+      },
+      {
+        q: "How long does a Claude MVP take?",
+        a: "Prsoo went from the first scoping call to launch in four weeks. Most first versions take four to eight weeks, depending on how many integrations they need.",
+      },
+      {
+        q: "Do you work with non-technical founders?",
+        a: "Most of my clients are. Updates come in plain language, with small wins shared as they ship and every decision explained before it is made.",
       },
       {
         q: "Can you add Claude to a product we already have?",
@@ -304,6 +316,11 @@ export const morePosts: Post[] = [
     description:
       "If your app reads users' Gmail, Google requires a CASA security assessment. What the Tier 2 assessment involved on a real product, and how to prepare.",
     date: "2026-12-06",
+    close: {
+      heading: "Facing a CASA assessment?",
+      text: "Send me your app's link. I'll tell you what the scan is likely to flag and what to fix before you pay a lab.",
+    },
+    related: ["casa-al1-tier-2-assessment", "casa-scan-findings-ai-built-app", "casa-saq-evidence-questions"],
     blocks: [
       { p: "Procursea reads supplier replies from its users' Gmail inboxes. That is the heart of the product, and it meant passing Google's security assessment, known as CASA. I took the app through the Tier 2 assessment and it passed. This is what it involved, for founders who are about to face it." },
       { h: "Why Google asks for it" },

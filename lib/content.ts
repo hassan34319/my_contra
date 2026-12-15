@@ -436,6 +436,8 @@ export type Post = {
   title: string;
   description: string;
   date: string;
+  close?: { heading: string; text: string };
+  related?: string[];
   blocks: ({ h: string } | { p: string } | { ul: string[] } | { code: string })[];
 };
 
